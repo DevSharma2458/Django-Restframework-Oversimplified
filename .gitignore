@@ -1,0 +1,16 @@
+# Django stuff:
+*.pyc
+__pycache__/
+db.sqlite3
+/static/
+/media/
+
+# Virtual environment
+venv/
+.env
+
+# VSCode
+.vscode/
+
+# OS
+.DS_Store
